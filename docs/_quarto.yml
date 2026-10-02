@@ -4,11 +4,12 @@ project:
   render:
     - index.qmd
     - presenter-thanks.qmd
+    - privacy.qmd
 
 website:
   title: "ChatGPT Plugins"
   description: "A collection of focused ChatGPT plugins and skills."
-  site-url: https://pbeens.github.io/chatgpt-plugins/
+  site-url: https://peter.beens.ca/chatgpt-plugins/
   navbar:
     title: "ChatGPT Plugins"
     left:

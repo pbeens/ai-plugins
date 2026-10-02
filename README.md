@@ -140,3 +140,16 @@ OpenAI's documentation is authoritative for supported manifest formats, import f
 - `prompts.md` — concise log of program-related prompts.
 
 The documentation site source lives in `docs/*.qmd`; generated files are written to `docs/_site/` and are deployed by `.github/workflows/pages.yml`.
+
+## Public Submission Preflight
+
+Before uploading a plugin ZIP to the OpenAI Plugins dashboard, confirm all of the following:
+
+- The plugin's primary icon is included in the ZIP, is square, is at least 256 × 256 pixels, and is no more than 5 MiB.
+- For Agent Plugins packages, `logo` and `composerIcon` are nested under `extensions.com.openai.interface` and point to real files inside the ZIP.
+- The category exactly matches a supported dashboard category, and the long description clearly explains the plugin's main purpose, intended users, and limitations.
+- The website and privacy-policy URLs are deployed and accessible without a login before uploading.
+- Support, terms, and any other URLs requested by the submission portal are also published and tested.
+- The ZIP is rebuilt after every manifest or asset change and inspected before upload.
+
+Skills-only plugins do not require MCP servers, reviewer credentials, test cases, or demo recordings. They still require complete listing metadata and a valid app icon.

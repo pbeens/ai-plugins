@@ -1,0 +1,27 @@
+---
+title: "Privacy Policy"
+subtitle: "Presenter Thanks"
+---
+
+**Effective date:** October 2, 2026
+
+This privacy policy describes the data practices of Presenter Thanks, a skill-only ChatGPT plugin published by Peter Beens.
+
+## What Presenter Thanks Does
+
+Presenter Thanks helps users draft short thank-you messages and speeches for presenters. It does not connect to external services, request account credentials, run an external server, or take actions outside ChatGPT.
+
+## Information Used During a Session
+
+The skill may use information that a user enters in a ChatGPT conversation, such as a presenter’s name, presentation topic, memorable points, and preferred tone. Presenter Thanks does not independently collect, store, sell, or share that information.
+
+The handling of conversation content by ChatGPT is governed by the [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/) and the terms that apply to the user’s ChatGPT account.
+
+## Changes
+
+This policy may be updated when the plugin’s behavior changes. The effective date above will be updated when a material revision is published.
+
+## Contact
+
+For questions about Presenter Thanks, use the support contact or support process associated with the plugin’s listing.
+

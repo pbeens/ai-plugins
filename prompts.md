@@ -1,3 +1,69 @@
+## 2026-10-02T13:06:00-04:00 — Confirm Persona identity verification
+
+- Prompt: Confirm whether Persona is an appropriate identity-verification provider for the OpenAI organization-verification flow.
+- Hostname: m4-mini
+- Technical context: The verification page is hosted at `inquiry.withpersona.com` and was reached from the OpenAI organization settings flow.
+
+## 2026-10-02T13:02:00-04:00 — Explain payment-method request during verification
+
+- Prompt: Explain why OpenAI is requesting a payment method during organization setup and plugin-submission verification.
+- Hostname: m4-mini
+- Technical context: The account is being configured for individual verification and public skills-only plugin submission.
+
+## 2026-10-02T12:58:00-04:00 — Reconfirm verification choice
+
+- Prompt: Reconfirm the recommended organization label, unchanged organization ID, and individual verification choice for a solo developer.
+- Hostname: m4-mini
+- Technical context: The recommended setup is `Beens Consulting` as the organization label, existing organization ID unchanged, and individual verification for publication under Peter Beens.
+
+## 2026-10-02T12:55:00-04:00 — Choose individual or business verification
+
+- Prompt: Advise whether to use “beensconsulting” or “Peter Beens” for organization setup and whether an individual verification is appropriate for a solo developer submitting a plugin.
+- Hostname: m4-mini
+- Technical context: OpenAI is requesting an organization name, existing organization ID, and individual or business verification for plugin submission.
+
+## 2026-10-02T12:51:00-04:00 — Locate the submission ZIP
+
+- Prompt: Identify where the Presenter Thanks ZIP package was created and provide its download location.
+- Hostname: m4-mini
+- Technical context: The package was generated at `exports/presenter-thanks-0.1.0.zip` and is ignored by Git because it is a generated artifact.
+
+## 2026-10-02T12:48:00-04:00 — Interpret the GitHub marketplace import form
+
+- Prompt: Explain whether the ChatGPT form labeled “Import marketplace from GitHub” publishes a marketplace publicly or only syncs workspace plugins.
+- Hostname: m4-mini
+- Technical context: The form offers GitHub source, optional path, branch/ref, and a warning that syncing can add or update workspace plugins.
+
+## 2026-10-02T12:44:00-04:00 — Build the public submission ZIP
+
+- Prompt: Create the Presenter Thanks ZIP package needed for upload to the public OpenAI plugin submission portal.
+- Hostname: m4-mini
+- Technical context: Rebuild from the current source, including the clarified `S`/`s` shortcut and synchronized plugin manifests.
+
+## 2026-10-02T12:40:00-04:00 — Clarify GitHub versus ZIP publication
+
+- Prompt: Clarify why public submission uses a ZIP when the plugin can also be referenced from a GitHub marketplace folder.
+- Hostname: m4-mini
+- Technical context: Distinguish OpenAI workspace GitHub marketplace import from submission to the universal public Plugins Directory.
+
+## 2026-10-02T12:36:00-04:00 — Clarify Actions cost and authentication
+
+- Prompt: Explain whether rendering Quarto files with GitHub Actions consumes paid usage, why Actions was selected instead of publishing directly from `docs/`, and whether its purpose was authentication.
+- Hostname: m4-mini
+- Technical context: The private repository uses a Quarto render step followed by GitHub Pages artifact deployment.
+
+## 2026-10-02T12:31:00-04:00 — Explain GitHub Pages Actions deployment
+
+- Prompt: Explain what GitHub Actions did when GitHub Pages was enabled and how it differs from publishing directly from a repository's `docs` folder.
+- Hostname: m4-mini
+- Technical context: This repository uses Quarto source files and a custom Pages workflow that renders and deploys `docs/_site`.
+
+## 2026-10-02T12:27:00-04:00 — Guide GitHub Pages workflow selection
+
+- Prompt: Explain which GitHub Pages workflow option to choose after selecting GitHub Actions as the publishing source.
+- Hostname: m4-mini
+- Technical context: The repository already contains a custom Quarto build-and-deploy workflow at `.github/workflows/pages.yml`.
+
 ## 2026-10-02T12:23:00-04:00 — Remove redundant homepage button
 
 - Prompt: Remove the large blue Presenter Thanks button because the linked title already provides navigation.

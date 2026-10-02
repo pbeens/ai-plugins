@@ -9,10 +9,13 @@
   "interface": {
     "displayName": "Presenter Thanks",
     "shortDescription": "Thank presenters warmly",
-    "longDescription": "Create a personalized thank-you speech for a presenter through a short, interactive drafting process.",
+    "longDescription": "Create short, personalized thank-you messages and speeches for presenters after meetings, conferences, classes, and other events. The plugin collects the presenter’s name, topic, key points, and desired tone, then drafts and shortens the message on request. It does not connect to external services or take actions.",
     "developerName": "Peter Beens",
     "category": "Productivity",
-    "defaultPrompt": "Help me write a short thank-you message for a presenter."
+    "defaultPrompt": "Help me write a short thank-you message for a presenter.",
+    "websiteURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks.html",
+    "privacyPolicyURL": "https://peter.beens.ca/chatgpt-plugins/privacy.html",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
   }
 }
-

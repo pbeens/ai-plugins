@@ -6,6 +6,7 @@ The intentional site pages are:
 
 - [Home](index.qmd)
 - [Presenter Thanks](presenter-thanks.qmd)
+- [Privacy Policy](privacy.qmd)
 - The plugin collection is listed directly on the home page.
 - [Plugins](plugins.qmd)
 

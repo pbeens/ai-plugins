@@ -8,6 +8,7 @@ import json
 import re
 import struct
 import sys
+from urllib.parse import urlparse
 from pathlib import Path
 
 
@@ -74,6 +75,18 @@ def validate_plugin(plugin: dict, manifest_path: Path) -> None:
     if not isinstance(plugin.get("description"), str) or not plugin["description"].strip():
         raise ValueError(f"Plugin description is required in {manifest_path.relative_to(ROOT)}")
     interface = plugin.get("extensions", {}).get("com.openai", {}).get("interface", {})
+    if not interface.get("category"):
+        raise ValueError(f"A supported category is required in {manifest_path.relative_to(ROOT)}")
+    if len(interface.get("longDescription", "")) < 40:
+        raise ValueError(f"longDescription must clearly explain the plugin purpose in {manifest_path.relative_to(ROOT)}")
+    for field in ("websiteURL", "privacyPolicyURL"):
+        parsed = urlparse(interface.get(field, ""))
+        if parsed.scheme != "https" or not parsed.netloc:
+            raise ValueError(f"{field} must be an absolute HTTPS URL in {manifest_path.relative_to(ROOT)}")
+    logo = interface.get("logo")
+    composer_icon = interface.get("composerIcon")
+    if logo != "./assets/icon.png" or composer_icon != "./assets/icon.png":
+        raise ValueError(f"logo and composerIcon must reference ./assets/icon.png in {manifest_path.relative_to(ROOT)}")
     short_description = interface.get("shortDescription", "")
     if len(short_description) > 30:
         raise ValueError(f"shortDescription exceeds 30 characters for {name}")
@@ -86,8 +99,10 @@ def validate_plugin(plugin: dict, manifest_path: Path) -> None:
     if not icon.is_file():
         raise ValueError(f"Missing icon: {icon.relative_to(ROOT)}")
     width, height = png_dimensions(icon)
-    if not 48 <= width <= 4096 or not 48 <= height <= 4096 or width != height:
-        raise ValueError(f"Icon must be square and 48-4096px: {icon.relative_to(ROOT)}")
+    if not 256 <= width <= 4096 or not 256 <= height <= 4096 or width != height:
+        raise ValueError(f"Submission icon must be square and 256-4096px: {icon.relative_to(ROOT)}")
+    if icon.stat().st_size > 5 * 1024 * 1024:
+        raise ValueError(f"Icon must be no larger than 5 MiB: {icon.relative_to(ROOT)}")
     overlay_path = manifest_path.parent / ".codex-plugin" / "plugin.json"
     if overlay_path.is_file():
         overlay = read_json(overlay_path)
@@ -126,4 +141,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
