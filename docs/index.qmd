@@ -11,7 +11,7 @@ Explore a growing collection of focused plugins designed to help with everyday w
 
 ## Plugins
 
-### [Presenter Thanks](presenter-thanks.qmd)
+### [Presenter Thanks](presenter-thanks/index.qmd)
 
 Create a short, personalized thank-you speech or message for a presenter.
 

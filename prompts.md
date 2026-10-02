@@ -165,3 +165,8 @@
 - Prompt: Set up this repository as the GitHub-managed source of truth for migrating public Custom GPTs into ChatGPT plugins and skills, beginning with Presenter Thanks and later using HumanEyes as a reference implementation.
 - Hostname: m4-mini
 - Technical context: Presenter Thanks source files are available in `/Volumes/SSD-2TB/GitHub/My-Custom-GPT-Archive-Private/gpts/Presenter Thanks`; OpenAI marketplace guidance is the referenced GitHub synchronization article.
+## 2026-10-02T12:48:36-04:00 — Standardize per-plugin website and privacy pages
+
+- Prompt: Decide whether privacy policies should be hosted on the public plugin website and establish a standard in which every plugin has its own website folder containing a landing page and a privacy-policy URL.
+- Hostname: m4-mini
+- Technical context: Presenter Thanks is being prepared for public submission; its manifest currently points to site-level pages that should be reorganized into a plugin-specific folder.

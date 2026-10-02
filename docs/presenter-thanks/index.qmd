@@ -47,4 +47,3 @@ Presenter Thanks is not publicly available yet. Once it is released, this page w
 | Package name | `presenter-thanks` |
 | Type | Skill-only plugin |
 | Status | In preparation |
-

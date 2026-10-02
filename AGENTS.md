@@ -60,6 +60,9 @@ Before creating a ZIP for public submission, verify the exact package that will 
 - Any support, terms, or other policy URLs required by the submission portal are published and verified before upload.
 - The ZIP is rebuilt after metadata changes and inspected for hidden files, missing assets, and stale manifests.
 - Skills-only plugins do not need MCP test cases, reviewer credentials, or a demo recording, but they still need complete listing metadata and a valid icon.
+- Give every public plugin a dedicated website folder under `docs/<plugin-name>/`.
+- Put the plugin landing page at `docs/<plugin-name>/index.qmd` and keep plugin-specific policy pages, including `privacy.qmd`, in that same folder.
+- Set `websiteURL` to the deployed plugin folder URL and `privacyPolicyURL` to the deployed policy page within that folder.
 
 ## Plugin Organization
 

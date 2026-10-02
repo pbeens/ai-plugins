@@ -5,10 +5,11 @@ This folder contains the Quarto source for the public plugin directory. The publ
 The intentional site pages are:
 
 - [Home](index.qmd)
-- [Presenter Thanks](presenter-thanks.qmd)
-- [Privacy Policy](privacy.qmd)
+- [Presenter Thanks](presenter-thanks/index.qmd)
+- [Presenter Thanks privacy policy](presenter-thanks/privacy.qmd)
 - The plugin collection is listed directly on the home page.
-- [Plugins](plugins.qmd)
+
+Each public plugin gets a dedicated folder under `docs/`. Its `index.qmd` is the user-facing landing page, and plugin-specific policy pages such as `privacy.qmd` stay beside it. Quarto publishes these as stable folder URLs, which are used by the plugin manifest.
 
 Render the site locally with `quarto render docs`. The generated `docs/_site/` directory is deployment output and is ignored by Git.
 

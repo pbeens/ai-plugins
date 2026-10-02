@@ -3,8 +3,8 @@ project:
   output-dir: _site
   render:
     - index.qmd
-    - presenter-thanks.qmd
-    - privacy.qmd
+    - presenter-thanks/index.qmd
+    - presenter-thanks/privacy.qmd
 
 website:
   title: "ChatGPT Plugins"

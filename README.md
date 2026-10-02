@@ -149,6 +149,7 @@ Before uploading a plugin ZIP to the OpenAI Plugins dashboard, confirm all of th
 - For Agent Plugins packages, `logo` and `composerIcon` are nested under `extensions.com.openai.interface` and point to real files inside the ZIP.
 - The category exactly matches a supported dashboard category, and the long description clearly explains the plugin's main purpose, intended users, and limitations.
 - The website and privacy-policy URLs are deployed and accessible without a login before uploading.
+- Each public plugin has a dedicated website folder with `index.qmd` for its landing page and a sibling `privacy.qmd` (or other policy page) for plugin-specific policies; the manifest URLs point to the deployed pages in that folder.
 - Support, terms, and any other URLs requested by the submission portal are also published and tested.
 - The ZIP is rebuilt after every manifest or asset change and inspected before upload.
 
