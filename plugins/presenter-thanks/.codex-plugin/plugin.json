@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "presenter-thanks",
+  "version": "0.1.0",
+  "description": "Create short, personalized thank-you messages for presenters.",
+  "author": {
+    "name": "Peter Beens"
+  },
+  "interface": {
+    "displayName": "Presenter Thanks",
+    "shortDescription": "Thank presenters warmly",
+    "longDescription": "Create a personalized thank-you speech for a presenter through a short, interactive drafting process.",
+    "developerName": "Peter Beens",
+    "category": "Productivity",
+    "defaultPrompt": "Help me write a short thank-you message for a presenter."
+  }
+}
+

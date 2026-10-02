@@ -1,0 +1,20 @@
+---
+title: "ChatGPT Plugins"
+subtitle: "Simple tools for better work and communication"
+---
+
+<div class="hero-copy">
+
+Explore a growing collection of focused plugins designed to help with everyday writing, communication, and creative work.
+
+</div>
+
+## Plugins
+
+### [Presenter Thanks](presenter-thanks.qmd)
+
+Create a short, personalized thank-you speech or message for a presenter.
+
+Provide the presenter's name, presentation topic, memorable points, and preferred tone. The plugin drafts the message interactively and supports `S` or `s` to shorten the current draft.
+
+**Status:** Not publicly available yet.

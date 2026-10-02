@@ -1,0 +1,142 @@
+# ChatGPT Plugins
+
+This repository is the GitHub-managed source of truth for a collection of ChatGPT plugins migrated from public Custom GPTs.
+
+It is intended to hold plugin packages, reusable skills, icons, marketplace metadata, migration notes, validation tools, and distributable ZIP files.
+
+The `docs/` folder is also a Quarto website that can be published through GitHub Pages. It includes built-in site search, a focused plugin catalog, direct plugin links, and a Buy Me a Coffee link.
+
+Render it locally with:
+
+```bash
+quarto render docs
+```
+
+## Create Your Own GitHub-Managed Plugin Marketplace
+
+This workflow is useful when you have one or more existing Custom GPTs and want to maintain their plugin or skill definitions through GitHub.
+
+### 1. Create a public or private GitHub repository
+
+The GitHub account used to import the marketplace must be able to read the marketplace repository and every repository referenced by it. Public and private GitHub repositories are supported.
+
+Review all repository contents before importing. A marketplace sync can add valid plugins from later repository changes.
+
+### 2. Use the required marketplace layout
+
+At minimum, the selected marketplace directory must contain:
+
+```text
+.agents/
+└── plugins/
+    └── marketplace.json
+```
+
+Each local plugin should be stored separately, for example:
+
+```text
+plugins/
+└── presenter-thanks/
+    ├── plugin.json
+    └── skills/
+        └── presenter-thanks/
+            └── SKILL.md
+```
+
+The portable package manifest is the root `plugin.json`. A `.codex-plugin/plugin.json` file may be included as a compatibility overlay for clients that require it; keep its identity and version synchronized with the root manifest.
+
+The marketplace manifest points to the plugin with a repository-relative path:
+
+```json
+{
+  "name": "my-plugins",
+  "interface": {
+    "displayName": "My Plugins"
+  },
+  "plugins": [
+    {
+      "name": "presenter-thanks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/presenter-thanks"
+      }
+    }
+  ]
+}
+```
+
+The marketplace path is relative to the selected marketplace root, not to `.agents/plugins/`.
+
+### 3. Preserve an existing plugin identity when needed
+
+To move an existing workspace plugin to GitHub management, use the plugin's admin-side ID in the matching marketplace entry:
+
+```json
+{
+  "name": "presenter-thanks",
+  "pluginId": "plugin_example_id",
+  "source": {
+    "source": "local",
+    "path": "./plugins/presenter-thanks"
+  }
+}
+```
+
+Do not put `pluginId` in the plugin's own `plugin.json`. The existing plugin must be in the same workspace and have the same plugin name for the takeover to work.
+
+### 4. Import the marketplace in ChatGPT
+
+In ChatGPT, open:
+
+1. Workspace settings.
+2. Plugins.
+3. Add.
+4. Import marketplace.
+
+Enter the GitHub repository URL only, without a branch or folder URL. If the marketplace manifest is below the repository root, enter that directory in Path. Do not enter `marketplace.json` itself.
+
+You may optionally specify a branch, tag, or commit. A branch receives future commits; a fixed commit keeps the marketplace at that revision.
+
+Review the import results and configure each plugin's workspace installation and authentication policies.
+
+### 5. Maintain and sync the marketplace
+
+New marketplaces normally check for updates daily. You can request an immediate update from Workspace settings > Plugins > Marketplaces > Sync now.
+
+Review repository changes before merging them. A sync can add new marketplace entries and update existing plugins. If an update is invalid, the previous working version is retained until the repository is fixed and synced again.
+
+Removing an entry from GitHub does not delete the imported workspace copy; it is marked as no longer in source. Deleting the marketplace in ChatGPT removes its imported plugins.
+
+### 6. Validate before importing
+
+Before importing or syncing, verify that:
+
+- `.agents/plugins/marketplace.json` is valid JSON.
+- Every marketplace source path exists.
+- Every plugin has its required manifest.
+- The portable plugin manifest is the root `plugin.json`.
+- Every packaged skill has a valid `SKILL.md`.
+- Existing `pluginId` values are recorded only in the marketplace entry.
+- No private instructions, credentials, tokens, or unrelated files are included.
+
+This repository includes validation and packaging automation so these checks can run locally and through GitHub Actions.
+
+## OpenAI Reference
+
+Follow the current OpenAI guidance for importing and syncing plugin marketplaces from GitHub:
+
+[Importing and syncing plugin marketplaces from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)
+
+OpenAI's documentation is authoritative for supported manifest formats, import fields, plugin identity preservation, workspace access, synchronization, and removal behavior.
+
+## Repository Structure
+
+- `.agents/plugins/` — marketplace configuration.
+- `plugins/` — self-contained plugin packages.
+- `docs/` — user-facing plugin pages and migration documentation.
+- `scripts/` — validation and packaging utilities.
+- `.github/workflows/` — automated checks.
+- `tasks.md` — active work and handoff notes.
+- `prompts.md` — concise log of program-related prompts.
+
+The documentation site source lives in `docs/*.qmd`; generated files are written to `docs/_site/` and are deployed by `.github/workflows/pages.yml`.

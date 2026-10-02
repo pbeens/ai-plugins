@@ -1,0 +1,26 @@
+---
+title: "About"
+subtitle: "How this plugin collection is maintained"
+---
+
+## GitHub as the Source of Truth
+
+Each plugin is maintained as a self-contained package under `plugins/`. The marketplace manifest in `.agents/plugins/marketplace.json` points to those packages and preserves existing plugin IDs when a workspace plugin is moved to GitHub management.
+
+## A Simple Migration Workflow
+
+1. Archive the original Custom GPT instructions and assets.
+2. Adapt the workflow into a reusable `SKILL.md`.
+3. Add a portable plugin manifest and any compatibility overlay.
+4. Record the source mapping and migration decisions.
+5. Run validation and generate a ZIP package.
+6. Review the change before importing or syncing the public marketplace.
+
+## Validation and Packaging
+
+The repository checks JSON manifests, local marketplace paths, skill frontmatter, icon dimensions, and synchronized compatibility metadata. GitHub Actions runs those checks and uploads ZIP packages as workflow artifacts.
+
+## Official Reference
+
+The marketplace workflow follows [OpenAI's guidance for importing and syncing plugin marketplaces from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github).
+

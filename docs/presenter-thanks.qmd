@@ -1,0 +1,50 @@
+---
+title: "Presenter Thanks"
+subtitle: "A simple way to thank a presenter well"
+---
+
+Presenter Thanks helps you create a short, personal thank-you speech or message after a presentation.
+
+## What It Does
+
+The plugin guides you through a few quick prompts and builds the message as you go. You can provide as much or as little detail as you have, then adjust the result before using it.
+
+It can incorporate:
+
+- The presenter's name or names
+- The presentation topic
+- Memorable points, examples, or quotations
+- The tone you want, such as formal, professional, warm, or light-hearted
+
+## How It Works
+
+Presenter Thanks uses an interactive drafting process:
+
+1. Enter the presenter's name.
+2. Add the presentation topic.
+3. Share one or more points you appreciated.
+4. Choose the tone.
+5. Review and refine the finished message.
+
+After each key point, type **`S`** or **`s`** and submit it to shorten the current draft. Or enter another point to make the message more specific.
+
+## Good For
+
+- Closing remarks after a presentation
+- Conference and event thank-yous
+- Professional meetings
+- Classroom or community presentations
+- Short spoken acknowledgements
+
+## Availability
+
+Presenter Thanks is not publicly available yet. Once it is released, this page will include the link to open it in ChatGPT.
+
+## Details
+
+| Field | Value |
+|---|---|
+| Package name | `presenter-thanks` |
+| Type | Skill-only plugin |
+| Status | In preparation |
+

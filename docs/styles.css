@@ -1,0 +1,47 @@
+:root {
+  --site-ink: #17313d;
+  --site-teal: #0f766e;
+  --site-rust: #b45309;
+  --site-surface: #f7fbfa;
+  --site-line: #b9d3cf;
+}
+
+body {
+  color: var(--site-ink);
+  background: var(--site-surface);
+}
+
+.navbar {
+  border-bottom: 3px solid var(--site-teal);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: var(--site-ink) !important;
+  font-weight: 650;
+}
+
+.hero-copy {
+  max-width: 54rem;
+  padding: 1.25rem 0 1.5rem;
+  color: #34515e;
+  font-size: 1.2rem;
+  line-height: 1.65;
+}
+
+.sidebar-navigation .sidebar-item-container .active {
+  color: var(--site-teal);
+  font-weight: 700;
+}
+
+table {
+  background: #ffffff;
+}
+
+a {
+  color: var(--site-teal);
+}
+
+a:hover {
+  color: var(--site-rust);
+}

@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - presenter-thanks.qmd
+
+website:
+  title: "ChatGPT Plugins"
+  description: "A collection of focused ChatGPT plugins and skills."
+  site-url: https://pbeens.github.io/chatgpt-plugins/
+  navbar:
+    title: "ChatGPT Plugins"
+    left:
+      - href: index.qmd
+        text: Home
+    right:
+      - text: "☕ Buy me a coffee"
+        href: https://buymeacoffee.com/pbeens
+        target: _blank
+  search:
+    location: navbar
+    type: overlay
+    keyboard-shortcut: [f, "/", s]
+  page-navigation: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-title: "On this page"
+    smooth-scroll: true
+    link-external-newwindow: true

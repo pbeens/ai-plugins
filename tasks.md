@@ -1,0 +1,34 @@
+# Tasks
+
+## Current Focus
+
+Migrate Presenter Thanks into a validated, skill-only plugin package.
+
+## Next Tasks
+
+- [x] Create repository guidance and marketplace layout.
+- [x] Convert Presenter Thanks instructions into a `SKILL.md`.
+- [x] Copy and verify the Presenter Thanks icon.
+- [x] Add the preserved plugin ID to the marketplace entry.
+- [x] Add validation and ZIP packaging scripts.
+- [x] Add GitHub Actions validation.
+- [ ] Test the plugin locally in ChatGPT or Codex.
+- [ ] Import the public GitHub marketplace into ChatGPT.
+- [ ] Record the final import result and migration status.
+- [ ] Add HumanEyes after Presenter Thanks is verified.
+- [ ] Add and integrate a feedback form into the GitHub Pages documentation site.
+- [x] Build the initial Quarto GitHub Pages site with search and Buy Me a Coffee navigation.
+
+## Open Questions
+
+- What GitHub owner and repository URL should be used for marketplace import?
+- Does the migrated skill reproduce the original GPT behavior closely enough?
+- Should the plugin description or conversation starters be revised?
+
+## Recently Completed
+
+- Confirmed Presenter Thanks as the first migration.
+- Located the original instructions and icon.
+- Confirmed public repository visibility.
+- Confirmed existing plugin ID.
+- Added a README workflow for future marketplace creators.

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/marketplace.schema.json",
+  "name": "pbeens-chatgpt-plugins",
+  "interface": {
+    "displayName": "Peter Beens Plugins",
+    "shortDescription": "Personal ChatGPT plugins",
+    "longDescription": "A GitHub-managed collection of skills-only ChatGPT plugins migrated from public Custom GPTs."
+  },
+  "plugins": [
+    {
+      "name": "presenter-thanks",
+      "pluginId": "plugin_c931ccb173648191977633464902339c",
+      "source": {
+        "source": "local",
+        "path": "./plugins/presenter-thanks"
+      }
+    }
+  ]
+}
+

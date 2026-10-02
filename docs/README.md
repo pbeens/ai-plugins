@@ -1,0 +1,17 @@
+# Documentation Website
+
+This folder contains the Quarto source for the public plugin directory. The published site uses the same basic visual language as the [AI in Education Policies reference site](https://peter.beens.ca/ai-in-education-policies/), including navbar search, teal and rust accents, focused landing-page copy, and a Buy Me a Coffee link.
+
+The intentional site pages are:
+
+- [Home](index.qmd)
+- [Presenter Thanks](presenter-thanks.qmd)
+- The plugin collection is listed directly on the home page.
+- [Plugins](plugins.qmd)
+
+Render the site locally with `quarto render docs`. The generated `docs/_site/` directory is deployment output and is ignored by Git.
+
+## Repository Documentation
+
+- [Plugin source notes](plugins/README.md) — internal descriptions and usage guidance.
+- [Migration records](migrations/README.md) — source mapping, decisions, and status for migrated Custom GPTs.
