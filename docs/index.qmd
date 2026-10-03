@@ -18,3 +18,9 @@ Create a short, personalized thank-you speech or message for a presenter.
 Provide the presenter's name, presentation topic, memorable points, and preferred tone. The plugin drafts the message interactively and supports `S` or `s` to shorten the current draft.
 
 **Status:** Not publicly available yet.
+
+### [Obsidian Notes](obsidian-notes/index.qmd)
+
+Turn messy or complex information into clear, structured Obsidian-style Markdown notes.
+
+**Status:** In preparation.

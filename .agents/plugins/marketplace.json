@@ -4,7 +4,7 @@
   "interface": {
     "displayName": "Peter Beens Plugins",
     "shortDescription": "Personal ChatGPT plugins",
-    "longDescription": "A GitHub-managed collection of skills-only ChatGPT plugins migrated from public Custom GPTs."
+    "longDescription": "A GitHub-managed collection of focused skills-only ChatGPT plugins for writing, communication, research, and everyday work."
   },
   "plugins": [
     {
@@ -14,7 +14,13 @@
         "source": "local",
         "path": "./plugins/presenter-thanks"
       }
+    },
+    {
+      "name": "obsidian-notes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/obsidian-notes"
+      }
     }
   ]
 }
-

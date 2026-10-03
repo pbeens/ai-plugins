@@ -7,6 +7,8 @@ The intentional site pages are:
 - [Home](index.qmd)
 - [Presenter Thanks](presenter-thanks/index.qmd)
 - [Presenter Thanks privacy policy](presenter-thanks/privacy.qmd)
+- [Obsidian Notes](obsidian-notes/index.qmd)
+- [Obsidian Notes privacy policy](obsidian-notes/privacy.qmd)
 - The plugin collection is listed directly on the home page.
 
 Each public plugin gets a dedicated folder under `docs/`. Its `index.qmd` is the user-facing landing page, and plugin-specific policy pages such as `privacy.qmd` stay beside it. Quarto publishes these as stable folder URLs, which are used by the plugin manifest.

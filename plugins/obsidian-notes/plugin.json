@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "obsidian-notes",
+  "version": "0.1.0",
+  "description": "Turn messy or complex information into clear Obsidian-style Markdown notes.",
+  "author": {
+    "name": "Peter Beens"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Obsidian Notes",
+        "shortDescription": "Create clear Obsidian notes",
+        "longDescription": "Obsidian Notes turns messy or complex information, including raw text, transcripts, and documents, into clean, clear, useful Obsidian-style Markdown notes. It explains the main idea, organizes important details with headings, callouts, lists, and formatting, and highlights what matters for understanding and recall. It does not connect to external services or take actions outside the ChatGPT conversation.",
+        "developerName": "Peter Beens",
+        "category": "Productivity",
+        "capabilities": [
+          "Turn complex information into structured Obsidian-style Markdown notes"
+        ],
+        "defaultPrompt": "Turn this information into a clear Obsidian-style Markdown note.",
+        "websiteURL": "https://peter.beens.ca/chatgpt-plugins/obsidian-notes/",
+        "privacyPolicyURL": "https://peter.beens.ca/chatgpt-plugins/obsidian-notes/privacy.html",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

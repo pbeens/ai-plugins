@@ -1,0 +1,26 @@
+---
+title: "Privacy Policy"
+subtitle: "Obsidian Notes"
+---
+
+**Effective date:** October 3, 2026
+
+This privacy policy describes the data practices of Obsidian Notes, a skill-only ChatGPT plugin published by Peter Beens.
+
+## What Obsidian Notes Does
+
+Obsidian Notes transforms information supplied by the user into structured Obsidian-style Markdown notes. It does not connect to external services, request account credentials, run an external server, or take actions outside ChatGPT.
+
+## Information Used During a Session
+
+The skill may use text, transcripts, documents, and other information that a user provides in a ChatGPT conversation. Obsidian Notes does not independently collect, store, sell, or share that information.
+
+The handling of conversation content by ChatGPT is governed by the [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/) and the terms that apply to the user’s ChatGPT account.
+
+## Changes
+
+This policy may be updated when the plugin’s behavior changes. The effective date above will be updated when a material revision is published.
+
+## Contact
+
+For questions about Obsidian Notes, use the support contact or support process associated with the plugin’s listing.

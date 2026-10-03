@@ -190,3 +190,8 @@
 - Prompt: Remove the generated `exports/` directory from `.gitignore` so updated plugin ZIP packages are visible and trackable in GitHub.
 - Hostname: m4-mini
 - Technical context: Submission packages are created under `exports/`, but the ignore rule currently hides them from Git status.
+## 2026-10-03T10:15:38-04:00 — Prepare Obsidian Notes for public submission
+
+- Prompt: Migrate the private Obsidian Notes Custom GPT from the supplied archive into the repository’s skill-only plugin format and guide the user through submitting it to the public OpenAI plugin directory.
+- Hostname: m4-mini
+- Technical context: The source archive contains `instructions.md` and a 512×512 `logo.png`; the source GPT URL is recorded in the migration notes.

@@ -1,0 +1,34 @@
+---
+title: "Obsidian Notes"
+subtitle: "Turn complex information into useful notes"
+---
+
+Obsidian Notes turns messy or complex information into clean, clear, useful Obsidian-style Markdown notes.
+
+## What It Does
+
+Give it raw text, a transcript, a document, or another difficult source. It explains the main idea, organizes important details, and highlights what matters for understanding and recall.
+
+It can use:
+
+- Clear headings and sections
+- Obsidian callouts
+- Lists and tables
+- Examples and explanations
+- A consistent filename and title format
+
+## Good For
+
+- Meeting and interview transcripts
+- Dense articles and reports
+- Research notes
+- Technical explanations
+- Study and teaching materials
+
+## Availability
+
+Obsidian Notes is being prepared for public submission.
+
+## Privacy
+
+Read the [Obsidian Notes privacy policy](privacy.html).

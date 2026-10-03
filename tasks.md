@@ -2,7 +2,7 @@
 
 ## Current Focus
 
-Migrate Presenter Thanks into a validated, skill-only plugin package.
+Prepare Obsidian Notes as the next validated, skill-only plugin package for public submission.
 
 ## Next Tasks
 
@@ -15,6 +15,10 @@ Migrate Presenter Thanks into a validated, skill-only plugin package.
 - [ ] Test the plugin locally in ChatGPT or Codex.
 - [ ] Import the public GitHub marketplace into ChatGPT.
 - [ ] Record the final import result and migration status.
+- [x] Inspect Obsidian Notes source instructions and icon.
+- [x] Create the initial Obsidian Notes skill package and migration record.
+- [ ] Confirm Obsidian Notes support and terms URLs before public submission.
+- [ ] Build and inspect the Obsidian Notes submission ZIP.
 - [ ] After deployment, verify every plugin landing page and privacy-policy URL returns successfully before public submission.
 - [ ] Add HumanEyes after Presenter Thanks is verified.
 - [ ] Add and integrate a feedback form into the GitHub Pages documentation site.
