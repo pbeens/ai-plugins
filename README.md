@@ -121,6 +121,8 @@ Before importing or syncing, verify that:
 
 This repository includes validation and packaging automation so these checks can run locally and through GitHub Actions.
 
+Generated submission packages are written to `exports/` and are intentionally tracked in Git so updated ZIP files remain visible in the repository and can be downloaded from GitHub.
+
 ## OpenAI Reference
 
 Follow the current OpenAI guidance for importing and syncing plugin marketplaces from GitHub:
@@ -128,6 +130,8 @@ Follow the current OpenAI guidance for importing and syncing plugin marketplaces
 [Importing and syncing plugin marketplaces from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)
 
 OpenAI's documentation is authoritative for supported manifest formats, import fields, plugin identity preservation, workspace access, synchronization, and removal behavior.
+
+For public-directory eligibility and review expectations, also follow the official [OpenAI Plugin Guidelines](https://developers.openai.com/plugins/plugin-guidelines). These guidelines apply to skills-only plugins as well as plugins with MCP servers or optional UI. In particular, review each plugin's purpose and originality, reliability, clear naming and descriptions, privacy practices, respect for user intent, and any applicable safety requirements before submission.
 
 ## Repository Structure
 
@@ -147,7 +151,7 @@ Before uploading a plugin ZIP to the OpenAI Plugins dashboard, confirm all of th
 
 - The plugin's primary icon is included in the ZIP, is square, is at least 256 × 256 pixels, and is no more than 5 MiB.
 - For Agent Plugins packages, `logo` and `composerIcon` are nested under `extensions.com.openai.interface` and point to real files inside the ZIP.
-- The category exactly matches a supported dashboard category, and the long description clearly explains the plugin's main purpose, intended users, and limitations.
+- The category exactly matches a supported dashboard category and agrees with the category selected during submission; the long description should identify the plugin's main purpose, intended users, and limitations in its opening text.
 - The website and privacy-policy URLs are deployed and accessible without a login before uploading.
 - Each public plugin has a dedicated website folder with `index.qmd` for its landing page and a sibling `privacy.qmd` (or other policy page) for plugin-specific policies; the manifest URLs point to the deployed pages in that folder.
 - Support, terms, and any other URLs requested by the submission portal are also published and tested.

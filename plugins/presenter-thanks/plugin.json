@@ -10,10 +10,13 @@
     "com.openai": {
       "interface": {
         "displayName": "Presenter Thanks",
-        "shortDescription": "Thank presenters warmly",
-        "longDescription": "Create short, personalized thank-you messages and speeches for presenters after meetings, conferences, classes, and other events. The plugin collects the presenter’s name, topic, key points, and desired tone, then drafts and shortens the message on request. It does not connect to external services or take actions.",
+        "shortDescription": "Write presenter thank-yous",
+        "longDescription": "Presenter Thanks is a communication-writing plugin for creating short, personalized thank-you messages and speeches for presenters after meetings, conferences, classes, and other events. It asks for the presenter’s name, presentation topic, memorable points, and desired tone, then drafts and shortens the message on request. It is intended for people preparing spoken or written acknowledgements. It does not connect to external services, collect information outside the ChatGPT conversation, or take actions.",
         "developerName": "Peter Beens",
-        "category": "Productivity",
+        "category": "Communication",
+        "capabilities": [
+          "Draft short thank-you messages and speeches for presenters"
+        ],
         "defaultPrompt": "Help me write a short thank-you message for a presenter.",
         "websiteURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks/",
         "privacyPolicyURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks/privacy.html",

@@ -53,13 +53,14 @@ Before creating a ZIP for public submission, verify the exact package that will 
 
 - The primary icon is a square PNG, at least 256 × 256 pixels, no more than 5 MiB, and included in the ZIP.
 - `logo` and `composerIcon` are inside `extensions.com.openai.interface` for the portable root manifest.
-- The category is an exact supported dashboard category and the long description plainly states the plugin's purpose, intended users, and limitations.
+- The category is an exact supported dashboard category, agrees with the dashboard selection, and the long description plainly states the plugin's purpose, intended users, and limitations in its opening text.
 - `websiteURL` identifies the plugin and is publicly reachable without a login.
 - `privacyPolicyURL` points to a published, publicly reachable privacy policy that matches the plugin's actual data practices.
 - Verify the final URLs against the deployed custom domain, not only the GitHub Pages fallback URL.
 - Any support, terms, or other policy URLs required by the submission portal are published and verified before upload.
 - The ZIP is rebuilt after metadata changes and inspected for hidden files, missing assets, and stale manifests.
 - Skills-only plugins do not need MCP test cases, reviewer credentials, or a demo recording, but they still need complete listing metadata and a valid icon.
+- Before public submission, review the official [OpenAI Plugin Guidelines](https://developers.openai.com/plugins/plugin-guidelines), including purpose and originality, reliability, clear descriptions, privacy, respect for user intent, and safety requirements.
 - Give every public plugin a dedicated website folder under `docs/<plugin-name>/`.
 - Put the plugin landing page at `docs/<plugin-name>/index.qmd` and keep plugin-specific policy pages, including `privacy.qmd`, in that same folder.
 - Set `websiteURL` to the deployed plugin folder URL and `privacyPolicyURL` to the deployed policy page within that folder.

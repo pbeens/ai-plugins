@@ -15,6 +15,7 @@ Migrate Presenter Thanks into a validated, skill-only plugin package.
 - [ ] Test the plugin locally in ChatGPT or Codex.
 - [ ] Import the public GitHub marketplace into ChatGPT.
 - [ ] Record the final import result and migration status.
+- [ ] After deployment, verify every plugin landing page and privacy-policy URL returns successfully before public submission.
 - [ ] Add HumanEyes after Presenter Thanks is verified.
 - [ ] Add and integrate a feedback form into the GitHub Pages documentation site.
 - [x] Build the initial Quarto GitHub Pages site with search and Buy Me a Coffee navigation.

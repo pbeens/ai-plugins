@@ -170,3 +170,23 @@
 - Prompt: Decide whether privacy policies should be hosted on the public plugin website and establish a standard in which every plugin has its own website folder containing a landing page and a privacy-policy URL.
 - Hostname: m4-mini
 - Technical context: Presenter Thanks is being prepared for public submission; its manifest currently points to site-level pages that should be reorganized into a plugin-specific folder.
+## 2026-10-02T12:52:29-04:00 — Link Presenter Thanks to its privacy policy
+
+- Prompt: Add a visible link from the Presenter Thanks plugin page to its privacy policy because the policy page exists but is not discoverable from the plugin landing page.
+- Hostname: m4-mini
+- Technical context: The policy is published as `docs/presenter-thanks/privacy.qmd` and the manifest points to the corresponding deployed `privacy.html` URL.
+## 2026-10-02T12:55:23-04:00 — Strengthen category evidence in the ZIP metadata
+
+- Prompt: Consider whether the ZIP needs supporting information beyond the `Productivity` category metadata to help OpenAI confirm the plugin’s selected category.
+- Hostname: m4-mini
+- Technical context: The submission warning says the category could not be confirmed and asks for a clearer explanation of the plugin’s main purpose.
+## 2026-10-02T12:58:00-04:00 — Record the official OpenAI Plugin Guidelines
+
+- Prompt: Add the official OpenAI Plugin Guidelines to the repository documentation as a required reference for future plugin development and submission.
+- Hostname: m4-mini
+- Technical context: The referenced guidelines apply to all public-directory plugins, including skills-only plugins.
+## 2026-10-02T12:57:35-04:00 — Track generated ZIP packages in Git
+
+- Prompt: Remove the generated `exports/` directory from `.gitignore` so updated plugin ZIP packages are visible and trackable in GitHub.
+- Hostname: m4-mini
+- Technical context: Submission packages are created under `exports/`, but the ignore rule currently hides them from Git status.

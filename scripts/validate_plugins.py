@@ -15,6 +15,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MARKETPLACE = ROOT / ".agents" / "plugins" / "marketplace.json"
 NAME_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+SUPPORTED_CATEGORIES = {
+    "Productivity",
+    "Creativity",
+    "Developer Tools",
+    "Business & Operations",
+    "Data & Analytics",
+    "Communication",
+    "Education & Research",
+    "Security",
+    "Finance",
+    "Healthcare",
+    "Travel",
+    "Entertainment",
+    "Other",
+}
 
 
 def read_json(path: Path) -> dict:
@@ -75,14 +90,22 @@ def validate_plugin(plugin: dict, manifest_path: Path) -> None:
     if not isinstance(plugin.get("description"), str) or not plugin["description"].strip():
         raise ValueError(f"Plugin description is required in {manifest_path.relative_to(ROOT)}")
     interface = plugin.get("extensions", {}).get("com.openai", {}).get("interface", {})
-    if not interface.get("category"):
-        raise ValueError(f"A supported category is required in {manifest_path.relative_to(ROOT)}")
+    if interface.get("category") not in SUPPORTED_CATEGORIES:
+        raise ValueError(f"category must be one of the supported OpenAI categories in {manifest_path.relative_to(ROOT)}")
     if len(interface.get("longDescription", "")) < 40:
         raise ValueError(f"longDescription must clearly explain the plugin purpose in {manifest_path.relative_to(ROOT)}")
+    parsed_urls = {}
     for field in ("websiteURL", "privacyPolicyURL"):
         parsed = urlparse(interface.get(field, ""))
         if parsed.scheme != "https" or not parsed.netloc:
             raise ValueError(f"{field} must be an absolute HTTPS URL in {manifest_path.relative_to(ROOT)}")
+        parsed_urls[field] = parsed
+    website_url = parsed_urls["websiteURL"]
+    privacy_url = parsed_urls["privacyPolicyURL"]
+    if not website_url.path.endswith("/"):
+        raise ValueError(f"websiteURL must identify a plugin folder ending in / in {manifest_path.relative_to(ROOT)}")
+    if privacy_url.netloc != website_url.netloc or not privacy_url.path.startswith(website_url.path):
+        raise ValueError(f"privacyPolicyURL must be hosted inside the websiteURL folder in {manifest_path.relative_to(ROOT)}")
     logo = interface.get("logo")
     composer_icon = interface.get("composerIcon")
     if logo != "./assets/icon.png" or composer_icon != "./assets/icon.png":
