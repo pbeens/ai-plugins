@@ -1,3 +1,10 @@
+## 2026-10-16T10:12:00-0400 — Archive OpenAI Plugin Guidelines
+
+- Prompt: Add the OpenAI Plugin Guidelines page as a local reference for plugin review and resubmission work.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Archive the official Markdown endpoint under `docs/references/`, add its source and refresh command to the reference index, and link the index from the root README.
+
 ## 2026-10-16T10:11:00-0400 — Document preview troubleshooting and normalize breadcrumbs
 
 - Prompt: Document the fixed Quarto preview address and troubleshooting steps, and keep the plugin breadcrumb link visible on the plugin landing page as well as child pages.

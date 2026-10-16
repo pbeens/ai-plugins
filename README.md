@@ -148,6 +148,8 @@ OpenAI's documentation is authoritative for supported manifest formats, import f
 
 For public-directory eligibility and review expectations, also follow the official [OpenAI Plugin Guidelines](https://developers.openai.com/plugins/plugin-guidelines). These guidelines apply to skills-only plugins as well as plugins with MCP servers or optional UI. In particular, review each plugin's purpose and originality, reliability, clear naming and descriptions, privacy practices, respect for user intent, and any applicable safety requirements before submission.
 
+An archived copy of the guidelines and a refresh command are maintained in [docs/references](docs/references/README.md).
+
 ## Repository Structure
 
 - `.agents/plugins/` — marketplace configuration.
