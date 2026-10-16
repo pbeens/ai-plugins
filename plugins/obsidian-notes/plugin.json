@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "obsidian-notes",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Turn messy or complex information into clear Obsidian-style Markdown notes.",
   "author": {
     "name": "Peter Beens"
@@ -11,7 +11,7 @@
       "interface": {
         "displayName": "Obsidian Notes",
         "shortDescription": "Create clear Obsidian notes",
-        "longDescription": "Obsidian Notes turns messy or complex information, including raw text, transcripts, and documents, into clean, clear, useful Obsidian-style Markdown notes. It explains the main idea, organizes important details with headings, callouts, lists, and formatting, and highlights what matters for understanding and recall. It does not connect to external services or take actions outside the ChatGPT conversation.",
+        "longDescription": "Obsidian Notes turns messy or complex information, including raw text, transcripts, and documents, into clean, clear, useful Obsidian-style Markdown notes in ChatGPT and Codex. It explains the main idea, organizes important details with headings, callouts, lists, and formatting, and highlights what matters for understanding and recall. It does not connect to external services or take actions outside the ChatGPT or Codex conversation.",
         "developerName": "Peter Beens",
         "category": "Productivity",
         "capabilities": [
@@ -20,6 +20,8 @@
         "defaultPrompt": "Turn this information into a clear Obsidian-style Markdown note.",
         "websiteURL": "https://peter.beens.ca/chatgpt-plugins/obsidian-notes/",
         "privacyPolicyURL": "https://peter.beens.ca/chatgpt-plugins/obsidian-notes/privacy.html",
+        "supportURL": "https://peter.beens.ca/chatgpt-plugins/obsidian-notes/support.html",
+        "termsOfServiceURL": "https://peter.beens.ca/chatgpt-plugins/obsidian-notes/terms.html",
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png"
       }

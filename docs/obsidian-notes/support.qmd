@@ -1,0 +1,29 @@
+---
+title: "Support"
+subtitle: "Obsidian Notes"
+---
+
+## Getting help
+
+Obsidian Notes is a skill-only plugin for ChatGPT and Codex that transforms
+user-provided text, transcripts, and documents into structured Obsidian-style
+Markdown notes.
+
+For support, report a reproducible problem or request an improvement through
+email: [support@beensconsulting.com](mailto:support@beensconsulting.com?subject=Obsidian%20Notes%20support%20request).
+Please do not include private conversation content, credentials, or other
+sensitive information in your message.
+
+When reporting a problem, include:
+
+- What you were trying to do
+- What happened
+- What you expected to happen
+- A sanitized example, if one is useful
+
+## Scope and limitations
+
+Obsidian Notes does not connect to an external service, run an external server,
+or take actions outside the ChatGPT or Codex conversation. ChatGPT and Codex
+availability, conversation handling, and account-level support remain governed
+by OpenAI.

@@ -5,17 +5,25 @@ subtitle: "Obsidian Notes"
 
 **Effective date:** October 3, 2026
 
-This privacy policy describes the data practices of Obsidian Notes, a skill-only ChatGPT plugin published by Peter Beens.
+This privacy policy describes the data practices of Obsidian Notes, a skill-only
+plugin for ChatGPT and Codex published by Peter Beens.
 
 ## What Obsidian Notes Does
 
-Obsidian Notes transforms information supplied by the user into structured Obsidian-style Markdown notes. It does not connect to external services, request account credentials, run an external server, or take actions outside ChatGPT.
+Obsidian Notes transforms information supplied by the user into structured
+Obsidian-style Markdown notes. It does not connect to external services, request
+account credentials, run an external server, or take actions outside ChatGPT or
+Codex.
 
 ## Information Used During a Session
 
-The skill may use text, transcripts, documents, and other information that a user provides in a ChatGPT conversation. Obsidian Notes does not independently collect, store, sell, or share that information.
+The skill may use text, transcripts, documents, and other information that a user
+provides in a ChatGPT or Codex conversation. Obsidian Notes does not independently
+collect, store, sell, or share that information.
 
-The handling of conversation content by ChatGPT is governed by the [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/) and the terms that apply to the user’s ChatGPT account.
+The handling of conversation content by ChatGPT or Codex is governed by the
+[OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/) and the
+terms that apply to the user’s ChatGPT or Codex account.
 
 ## Changes
 
@@ -23,4 +31,4 @@ This policy may be updated when the plugin’s behavior changes. The effective d
 
 ## Contact
 
-For questions about Obsidian Notes, use the support contact or support process associated with the plugin’s listing.
+For questions about Obsidian Notes, use the [Obsidian Notes support page](support.html).

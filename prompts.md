@@ -1,3 +1,45 @@
+## 2026-10-16T10:05:00-0400 — Suppress platform citation markup
+
+- Prompt: Update Obsidian Notes instructions so generated notes do not include strings such as `:chatgpt-content-reference{index="0"}`.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Strengthen the formatting rule, preserve ordinary Markdown links, and bump the package version to 0.1.2.
+
+## 2026-10-16T10:04:00-0400 — Document ChatGPT and Codex compatibility
+
+- Prompt: Update the Obsidian Notes documentation to explain that the plugin works with both ChatGPT and Codex.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Update the public page, support, privacy, terms, and listing descriptions while preserving the skill-only scope.
+
+## 2026-10-16T10:03:00-0400 — Add Obsidian Notes support email
+
+- Prompt: Put `support@beensconsulting.com` on the Obsidian Notes support page and pre-populate the email subject line.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Use a public `mailto:` link with the subject `Obsidian Notes support request`.
+
+## 2026-10-16T10:02:00-0400 — Document website preview and build commands
+
+- Prompt: Add README guidance explaining how to preview and build the Quarto website again.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Document `quarto preview docs`, `quarto render docs`, the local server stop command, and the `docs/_site/` output directory.
+
+## 2026-10-16T09:45:00-0400 — Address Obsidian Notes directory rejection
+
+- Prompt: Respond to the Obsidian Notes public-directory rejection feedback indicating that automated checks passed but human review may require Support and Terms of Service URLs.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Add public policy pages, wire both manifest URLs, bump the package version, and prepare a new submission ZIP.
+
+## 2026-10-16T09:41:41-0400 — Archive OpenAI plugin submission requirements
+
+- Prompt: Download the OpenAI plugin submission-errors documentation as a local reference and prepare for periodic updates when the source requirements change.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Archive the official Markdown endpoint under `docs/references/` and document the refresh command.
+
 ## 2026-10-02T13:06:00-04:00 — Confirm Persona identity verification
 
 - Prompt: Confirm whether Persona is an appropriate identity-verification provider for the OpenAI organization-verification flow.

@@ -27,7 +27,8 @@ It can use:
 
 ## Availability
 
-Obsidian Notes is being prepared for public submission.
+Obsidian Notes works in both ChatGPT and Codex. It is being prepared for
+public submission.
 
 ## Privacy
 

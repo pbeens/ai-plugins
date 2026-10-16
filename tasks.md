@@ -17,7 +17,7 @@ Prepare Obsidian Notes as the next validated, skill-only plugin package for publ
 - [ ] Record the final import result and migration status.
 - [x] Inspect Obsidian Notes source instructions and icon.
 - [x] Create the initial Obsidian Notes skill package and migration record.
-- [ ] Confirm Obsidian Notes support and terms URLs before public submission.
+- [x] Add Obsidian Notes support and terms URLs after directory review feedback.
 - [ ] Build and inspect the Obsidian Notes submission ZIP.
 - [ ] After deployment, verify every plugin landing page and privacy-policy URL returns successfully before public submission.
 - [ ] Add HumanEyes after Presenter Thanks is verified.

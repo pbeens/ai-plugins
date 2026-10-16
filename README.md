@@ -6,11 +6,19 @@ It is intended to hold plugin packages, reusable skills, icons, marketplace meta
 
 The `docs/` folder is also a Quarto website that can be published through GitHub Pages. It includes built-in site search, a focused plugin catalog, direct plugin links, and a Buy Me a Coffee link.
 
-Render it locally with:
+Preview or build the website locally with Quarto:
 
 ```bash
+# Start a live local preview at the URL shown by Quarto.
+quarto preview docs
+
+# Build the complete static website.
 quarto render docs
 ```
+
+The preview server watches the source files and refreshes as you edit. Stop it
+with `Ctrl+C`. The build writes the generated site to `docs/_site/`; that
+directory is deployment output and is ignored by Git.
 
 ## Create Your Own GitHub-Managed Plugin Marketplace
 

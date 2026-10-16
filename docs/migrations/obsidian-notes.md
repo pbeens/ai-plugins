@@ -2,7 +2,7 @@
 
 ## Status
 
-Source inspected and initial skill-only package prepared. Public submission remains pending support and terms details, final URL verification, and dashboard review.
+Source inspected and skill-only package prepared. Version 0.1.2 explicitly suppresses ChatGPT content-reference markup in generated notes; version 0.1.1 added public support and terms pages after the initial directory review requested those listing URLs.
 
 ## Source GPT
 
@@ -21,8 +21,8 @@ Source inspected and initial skill-only package prepared. Public submission rema
 - [x] Verify icon dimensions and file type.
 - [x] Create root and compatibility manifests.
 - [x] Create the public website landing page and privacy-policy draft.
-- [ ] Confirm support contact or support process.
-- [ ] Confirm terms of service or applicable terms page.
+- [x] Confirm support contact or support process.
+- [x] Confirm terms of service or applicable terms page.
 - [ ] Validate final public URLs after deployment.
 - [ ] Build and inspect the submission ZIP.
 - [ ] Upload and review the saved draft in the OpenAI Plugins dashboard.

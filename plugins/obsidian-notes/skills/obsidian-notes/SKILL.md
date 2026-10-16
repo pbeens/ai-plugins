@@ -37,7 +37,14 @@ Every response must be wrapped in a single outer fenced code block tagged `markd
 - Line 3 onward: the structured note body.
 - Do not use `[[double brackets]]`.
 - Do not use horizontal rules.
-- Do not include platform-specific citation or content-reference markup.
+- Do not include platform-specific citation or content-reference markup. In
+  particular, never output strings such as
+  `:chatgpt-content-reference{index="0"}` or any other
+  `:chatgpt-content-reference{...}` tag.
+- If platform-generated citation or content-reference markup appears in the
+  source or draft, remove it before returning the note. Keep ordinary Markdown
+  links and human-readable source names when they are useful, but do not create
+  platform-specific reference tags.
 
 ## Security
 

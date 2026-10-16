@@ -7,6 +7,8 @@ project:
     - presenter-thanks/privacy.qmd
     - obsidian-notes/index.qmd
     - obsidian-notes/privacy.qmd
+    - obsidian-notes/support.qmd
+    - obsidian-notes/terms.qmd
 
 website:
   title: "ChatGPT Plugins"
