@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  preview:
+    port: 4444
   render:
     - index.qmd
     - presenter-thanks/index.qmd
@@ -15,6 +17,7 @@ website:
   description: "A collection of focused ChatGPT plugins and skills."
   site-url: https://peter.beens.ca/chatgpt-plugins/
   navbar:
+    pinned: true
     title: "ChatGPT Plugins"
     left:
       - href: index.qmd
@@ -33,6 +36,7 @@ format:
   html:
     theme: cosmo
     css: styles.css
+    include-after-body: navbar-breadcrumbs.html
     toc: true
     toc-title: "On this page"
     smooth-scroll: true

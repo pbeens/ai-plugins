@@ -1,0 +1,83 @@
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const navbar = document.querySelector(".navbar-nav.me-auto");
+    const brand = document.querySelector(".navbar-brand");
+
+    if (!navbar || !brand) {
+      return;
+    }
+
+    const root = new URL(brand.href);
+    const path = window.location.pathname.replace(/\/+$/, "");
+    const pages = [
+      {
+        prefix: "/obsidian-notes/",
+        title: "Obsidian Notes",
+        href: new URL("obsidian-notes/index.html", root).href,
+        children: {
+          "/privacy.html": "Privacy",
+          "/support.html": "Support",
+          "/terms.html": "Terms of Service"
+        }
+      },
+      {
+        prefix: "/presenter-thanks/",
+        title: "Presenter Thanks",
+        href: new URL("presenter-thanks/index.html", root).href,
+        children: {
+          "/privacy.html": "Privacy"
+        }
+      }
+    ];
+
+    const sitePath = root.pathname.replace(/index\.html$/, "");
+    const current = path.startsWith(sitePath) ? path.slice(sitePath.length - 1) : path;
+    const page = pages.find((item) => current.startsWith(item.prefix));
+
+    if (!page) {
+      return;
+    }
+
+    const addItem = (label, href, currentPage) => {
+      const item = document.createElement("li");
+      item.className = "nav-item plugin-breadcrumb-item";
+      if (href) {
+        const link = document.createElement("a");
+        link.className = "nav-link";
+        link.href = href;
+        link.textContent = label;
+        item.appendChild(link);
+      } else {
+        const text = document.createElement("span");
+        text.className = "nav-link plugin-breadcrumb-current";
+        text.textContent = label;
+        if (currentPage) {
+          text.setAttribute("aria-current", "page");
+        }
+        item.appendChild(text);
+      }
+      navbar.appendChild(item);
+    };
+
+    const addSeparator = () => {
+      const separator = document.createElement("li");
+      separator.className = "nav-item plugin-breadcrumb-separator";
+      separator.setAttribute("aria-hidden", "true");
+      separator.textContent = "|";
+      navbar.appendChild(separator);
+    };
+
+    addSeparator();
+    const isLanding = current === page.prefix || current === page.prefix + "index.html";
+    addItem(page.title, page.href, false);
+
+    if (!isLanding) {
+      const childPath = current.slice(page.prefix.length - 1);
+      const childTitle = page.children[childPath];
+      if (childTitle) {
+        addSeparator();
+        addItem(childTitle, null, true);
+      }
+    }
+  });
+</script>

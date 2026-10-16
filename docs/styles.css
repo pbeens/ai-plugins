@@ -21,6 +21,18 @@ body {
   font-weight: 650;
 }
 
+.plugin-breadcrumb-separator {
+  display: flex;
+  align-items: center;
+  padding: 0 0.15rem;
+  color: var(--site-ink);
+  font-weight: 650;
+}
+
+.plugin-breadcrumb-current {
+  cursor: default;
+}
+
 .hero-copy {
   max-width: 54rem;
   padding: 1.25rem 0 1.5rem;

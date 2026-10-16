@@ -15,7 +15,16 @@ The intentional site pages are:
 
 Each public plugin gets a dedicated folder under `docs/`. Its `index.qmd` is the user-facing landing page, and plugin-specific policy pages such as `privacy.qmd` stay beside it. Quarto publishes these as stable folder URLs, which are used by the plugin manifest.
 
-Render the site locally with `quarto render docs`. The generated `docs/_site/` directory is deployment output and is ignored by Git.
+The pinned site navbar adds a breadcrumb path for plugin pages, such as `Home | Obsidian Notes | Privacy`. The plugin link remains visible even on the plugin landing page. Plugin landing pages keep Privacy, Support, and Terms as separate content sections.
+
+Preview the site with `quarto preview docs`, which uses the fixed local address
+`http://localhost:4444/`. Build it with `quarto render docs`. The preview server
+reloads saved changes automatically; stop it with `Ctrl+C`. If an old browser
+tab shows `Bad resource ID` or a different `localhost` port, close that tab and
+reopen `http://localhost:4444/`. Run only one preview server at a time, and
+stop preview before a full render if Quarto reports an `unable to open database
+file` cache error. The generated `docs/_site/` directory is deployment output
+and is ignored by Git.
 
 ## Repository Documentation
 

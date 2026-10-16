@@ -1,3 +1,45 @@
+## 2026-10-16T10:11:00-0400 — Document preview troubleshooting and normalize breadcrumbs
+
+- Prompt: Document the fixed Quarto preview address and troubleshooting steps, and keep the plugin breadcrumb link visible on the plugin landing page as well as child pages.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Update repository and website README guidance, and make the navbar breadcrumb consistently show `Home | Plugin` before any child page label.
+
+## 2026-10-16T10:10:00-0400 — Stabilize the Quarto preview address
+
+- Prompt: Diagnose why Quarto preview keeps dying or requiring restarts and why the browser shows a changing localhost address with a `Bad resource ID` error.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: The active preview was healthy on port 4444 while the screenshot used stale port 7065; pin the project preview port to 4444 and document the stable URL.
+
+## 2026-10-16T10:09:00-0400 — Move breadcrumbs into the navbar
+
+- Prompt: Move breadcrumbs such as `Home | Obsidian Notes | Privacy` from the page body into the title bar/navbar.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Remove rendered body breadcrumbs and add a navbar script that derives plugin and current-page links from the URL.
+
+## 2026-10-16T10:08:00-0400 — Add visible page breadcrumbs
+
+- Prompt: Show a path such as `Home | Obsidian Notes | Privacy` at the top of each plugin page instead of hiding navigation in a dropdown.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Add semantic breadcrumb navigation to rendered pages and restore a direct Home link in the pinned navbar.
+
+## 2026-10-16T10:07:00-0400 — Move navigation into the site title bar
+
+- Prompt: Remove inline breadcrumb links from plugin pages, separate the Obsidian Notes Privacy, Support, and Terms sections, and move navigation into the title bar.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Replace page-body navigation with a pinned Quarto navbar menu containing plugin and policy pages.
+
+## 2026-10-16T10:06:00-0400 — Add plugin-page navigation links
+
+- Prompt: Add visible links to the Obsidian Notes support page on all plugin pages and make the site navigation visible at the top.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Add local breadcrumb-style links, a pinned Quarto navbar, and matching navigation on Presenter Thanks pages.
+
 ## 2026-10-16T10:05:00-0400 — Suppress platform citation markup
 
 - Prompt: Update Obsidian Notes instructions so generated notes do not include strings such as `:chatgpt-content-reference{index="0"}`.

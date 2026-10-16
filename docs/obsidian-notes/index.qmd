@@ -33,3 +33,11 @@ public submission.
 ## Privacy
 
 Read the [Obsidian Notes privacy policy](privacy.html).
+
+## Support
+
+Get help through the [Obsidian Notes support page](support.html).
+
+## Terms of Service
+
+Review the [Obsidian Notes terms of service](terms.html).

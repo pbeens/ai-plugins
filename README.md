@@ -9,16 +9,23 @@ The `docs/` folder is also a Quarto website that can be published through GitHub
 Preview or build the website locally with Quarto:
 
 ```bash
-# Start a live local preview at the URL shown by Quarto.
+# Start a live local preview at http://localhost:4444/.
 quarto preview docs
 
 # Build the complete static website.
 quarto render docs
 ```
 
-The preview server watches the source files and refreshes as you edit. Stop it
-with `Ctrl+C`. The build writes the generated site to `docs/_site/`; that
-directory is deployment output and is ignored by Git.
+The preview server watches the source files and refreshes as you edit. This
+project uses port `4444` so the preview address remains stable. Stop it with
+`Ctrl+C`. The build writes the generated site to `docs/_site/`; that directory
+is deployment output and is ignored by Git.
+
+If an old browser tab shows `Bad resource ID` or points to a different
+`localhost` port, close that tab and open `http://localhost:4444/` after
+starting the preview again. Run only one preview server at a time. Stop the
+preview server before running a full `quarto render docs` if Quarto reports an
+`unable to open database file` cache error.
 
 ## Create Your Own GitHub-Managed Plugin Marketplace
 
