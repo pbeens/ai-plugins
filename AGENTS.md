@@ -12,7 +12,7 @@ It stores plugin definitions, reusable skills, metadata, icons, migration notes,
 - Maintain multiple plugins in one repository.
 - Preserve existing plugin IDs where applicable.
 - Validate plugin structure and metadata.
-- Create ZIP packages for submission or archival.
+- Create OpenAI and Claude ZIP packages for submission or archival.
 - Maintain the GitHub marketplace configuration.
 - Document GPT-to-plugin mappings and migration status.
 
@@ -22,6 +22,7 @@ It stores plugin definitions, reusable skills, metadata, icons, migration notes,
 - `plugins/` — self-contained plugin packages.
 - `docs/` — user-facing plugin pages and migration documentation.
 - `scripts/` — shared validation and packaging utilities.
+- `skills/` — repository-local agent skills, such as `adapt-for-claude`.
 - `.github/workflows/` — GitHub automation.
 - `tasks.md` — active plans, open questions, and handoff notes.
 - `prompts.md` — program-related user prompt history.
@@ -73,6 +74,10 @@ Before creating a ZIP for public submission, verify the exact package that will 
 - Retain `.codex-plugin/plugin.json` only as a synchronized compatibility overlay when needed.
 - Put reusable workflow instructions in `skills/<skill-name>/SKILL.md`.
 - Put icons and visual assets in the plugin's `assets/` folder.
+- Put Claude-specific skill wording in `plugins/<plugin-name>/claude/`, mirroring
+  only the `skills/` files that differ. Use the `skills/adapt-for-claude` skill to
+  create or refresh these overlays; never edit the shared `skills/` source just to
+  suit Claude.
 - Keep migration explanations in `docs/migrations/`.
 
 ## Scripts and Automation
@@ -80,7 +85,8 @@ Before creating a ZIP for public submission, verify the exact package that will 
 - Put shared utilities in `scripts/`, not the repository root.
 - Scripts should be safe to run repeatedly.
 - Validation should fail clearly and explain how to fix the problem.
-- Packaging should produce deterministic, clearly named ZIP files.
+- Packaging should produce deterministic, clearly named ZIP files under
+  `exports/OpenAI/` and `exports/Claude/`.
 - GitHub Actions may validate and package artifacts, but must not publish or alter workspace settings without explicit authorization.
 
 ## Tasks and Prompt Traceability

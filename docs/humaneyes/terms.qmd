@@ -1,0 +1,38 @@
+---
+title: "Terms of Service"
+subtitle: "HumanEyes"
+---
+
+**Effective date:** October 18, 2026
+
+These terms apply to your use of HumanEyes, a skill-only plugin for ChatGPT and
+Codex published by Peter Beens.
+
+## Service
+
+HumanEyes revises text supplied by a user so it reads naturally while
+preserving meaning, intent, tone, formality, structure, and substantive content.
+It is provided through ChatGPT and Codex and does not connect to an external
+service, run an external server, or take actions outside the conversation.
+
+## Your responsibilities
+
+You are responsible for the information you provide, for reviewing revised text
+before relying on it, and for complying with applicable law and the rights of
+others. Do not provide information that you are not authorized to use.
+
+## No guarantee of accuracy
+
+Revised text may contain mistakes or may not reflect your intended nuance.
+HumanEyes is not a substitute for professional, legal, medical, financial, or
+other expert advice.
+
+## ChatGPT and Codex terms and availability
+
+Your use of ChatGPT or Codex and any related account is also governed by the
+terms and policies that apply to that service. Availability may change, and the
+plugin may be updated, suspended, or discontinued.
+
+## Contact
+
+For questions or issue reports, use the [HumanEyes support page](support.html).

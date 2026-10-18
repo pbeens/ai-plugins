@@ -1,0 +1,33 @@
+---
+title: "Privacy Policy"
+subtitle: "HumanEyes"
+---
+
+**Effective date:** October 18, 2026
+
+This privacy policy describes the data practices of HumanEyes, a skill-only
+plugin for ChatGPT and Codex published by Peter Beens.
+
+## What HumanEyes Does
+
+HumanEyes revises text supplied by the user. It does not connect to external
+services, request account credentials, run an external server, or take actions
+outside ChatGPT or Codex.
+
+## Information Used During a Session
+
+The skill may use text that a user provides in a ChatGPT or Codex conversation.
+HumanEyes does not independently collect, store, sell, or share that text.
+
+The handling of conversation content by ChatGPT or Codex is governed by the
+[OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/) and the
+terms that apply to the user's ChatGPT or Codex account.
+
+## Changes
+
+This policy may be updated when the plugin's behavior changes. The effective
+date above will be updated when a material revision is published.
+
+## Contact
+
+For questions about HumanEyes, use the [HumanEyes support page](support.html).

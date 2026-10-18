@@ -1,3 +1,52 @@
+## 2026-10-18T09:43:16-0400 — Add Obsidian Notes tagging task
+
+- Prompt: Add a future task to the Obsidian Notes plugin requiring vault-aware tag selection and the supplied conventions for existing tags, new tags, and escaped hash characters.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Record the work in `tasks.md`; do not implement the plugin change yet.
+
+## 2026-10-18T06:20:00-0400 — Bump Obsidian Notes to 0.1.3
+
+- Prompt: Bump the Obsidian Notes version so the rebuilt Claude skill with stronger citation cleanup is distinguishable from the earlier upload.
+- Hostname: m4-mini
+- Active agent: Claude Code
+- Technical context: Update both manifests, the migration note, and rebuild; remove the superseded Claude 0.1.2 ZIP so `exports/Claude/` keeps one ZIP per skill.
+
+## 2026-10-18T06:15:00-0400 — Strengthen Obsidian Notes citation cleanup for Claude
+
+- Prompt: Check whether the Claude Obsidian Notes skill prevents stray `content-reference` citation tags from appearing in notes.
+- Hostname: m4-mini
+- Active agent: Claude Code
+- Technical context: Replace the vague overlay rule with explicit tag patterns, including bracketed source markers, without naming another platform.
+
+## 2026-10-18T06:05:00-0400 — Keep one set of Claude ZIPs
+
+- Prompt: Produce only one set of ZIP files in the Claude exports folder, because separate plugin and skill packages are confusing.
+- Hostname: m4-mini
+- Active agent: Claude Code
+- Technical context: Drop the Claude plugin package build and write the upload-ready skill ZIPs directly to `exports/Claude/`.
+
+## 2026-10-18T05:50:00-0400 — Clarify HumanEyes license scope
+
+- Prompt: Make clear that the MIT notice in the HumanEyes phrase reference covers only the incorporated stop-slop phrases, not the whole skill.
+- Hostname: m4-mini
+- Active agent: Claude Code
+- Technical context: Scope the notice in the shared `phrases.md`, add a `license` frontmatter field to the Claude overlay, and rebuild the ZIPs.
+
+## 2026-10-18T05:33:00-0400 — Add a local skill for Claude skill exports
+
+- Prompt: Create a repository-local skill that adapts the ChatGPT plugins into upload-ready Claude skill ZIPs, fixing the issues found in the Claude export review and replacing ChatGPT, OpenAI, and Codex language with Claude-appropriate wording.
+- Hostname: m4-mini
+- Active agent: Claude Code
+- Technical context: Add `skills/adapt-for-claude/`, per-plugin `claude/` overlays with source-hash drift checks, and `exports/Claude/skills/` ZIPs validated for layout, description length, and platform terms.
+
+## 2026-10-18T15:29:00-0400 — Package HumanEyes as a ChatGPT and Codex plugin
+
+- Prompt: Create a new HumanEyes plugin package by rewriting the supplied source instructions to remove references to the original GPT and make the workflow usable in both ChatGPT and Codex.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Preserve the archived icon and phrase reference, create a skill-only package with manifests, register it in the marketplace, and add migration and public documentation.
+
 ## 2026-10-16T10:12:00-0400 — Archive OpenAI Plugin Guidelines
 
 - Prompt: Add the OpenAI Plugin Guidelines page as a local reference for plugin review and resubmission work.
@@ -286,3 +335,17 @@
 - Prompt: Migrate the private Obsidian Notes Custom GPT from the supplied archive into the repository’s skill-only plugin format and guide the user through submitting it to the public OpenAI plugin directory.
 - Hostname: m4-mini
 - Technical context: The source archive contains `instructions.md` and a 512×512 `logo.png`; the source GPT URL is recorded in the migration notes.
+## 2026-10-18T15:45:00-0400 — Separate OpenAI and Claude plugin exports
+
+- Prompt: Organize generated ZIP files into `exports/OpenAI/` and `exports/Claude/`, with Claude archives using Claude Code's package manifest and layout.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Update the packaging script, CI artifact path, repository guidance, and generated archives for all marketplace plugins.
+
+## 2026-10-18T05:19:44-0400 — Save Claude packaging guidance as a repository reference
+
+- Prompt: Save the supplied Claude guidance about sharing skills, marketplace packaging, public directory submission, organization sharing, and HumanEyes phrase-list licensing.
+- Hostname: m4-mini
+- Active agent: Codex
+- Technical context: Add an archival reference under `docs/references/` and link it from the reference index without treating the supplied claims as independently verified policy.
+

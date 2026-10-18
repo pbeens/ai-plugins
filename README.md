@@ -136,7 +136,37 @@ Before importing or syncing, verify that:
 
 This repository includes validation and packaging automation so these checks can run locally and through GitHub Actions.
 
-Generated submission packages are written to `exports/` and are intentionally tracked in Git so updated ZIP files remain visible in the repository and can be downloaded from GitHub.
+Generated submission packages are written to `exports/OpenAI/` and
+`exports/Claude/`. OpenAI packages use the Agent Plugin layout; Claude packages
+are standalone skills. The archives are intentionally tracked in Git so updated
+ZIP files remain visible in the repository and can be downloaded from GitHub.
+
+### Claude skill uploads
+
+`exports/Claude/<skill-name>-<version>.zip` files are ready to upload under
+**Customize > Skills** on claude.ai. Each holds one skill folder with `SKILL.md`
+at its root. The repository does not build Claude plugin packages
+(`.claude-plugin/plugin.json`); add that only if a Claude marketplace or directory
+submission is planned.
+
+Claude wording lives in `plugins/<plugin-name>/claude/`, an overlay that mirrors
+only the skill files that differ from the shared source. The packager merges it
+over `skills/` and fails when:
+
+- a skill mentions ChatGPT, OpenAI, Codex, or GPTs, or calls itself a plugin;
+- a `name` or `description` breaks Claude's upload limits (description at most
+  200 characters);
+- the shared source changed after its overlay was adapted.
+
+To adapt a plugin, follow [skills/adapt-for-claude/SKILL.md](skills/adapt-for-claude/SKILL.md),
+then run:
+
+```bash
+python3 scripts/package_plugins.py --record-overlays
+```
+
+Use `--record-overlays` only after creating or updating an overlay. Plain
+`python3 scripts/package_plugins.py` rebuilds every ZIP.
 
 ## OpenAI Reference
 
@@ -156,6 +186,7 @@ An archived copy of the guidelines and a refresh command are maintained in [docs
 - `plugins/` — self-contained plugin packages.
 - `docs/` — user-facing plugin pages and migration documentation.
 - `scripts/` — validation and packaging utilities.
+- `skills/` — repository-local agent skills, such as `adapt-for-claude`.
 - `.github/workflows/` — automated checks.
 - `tasks.md` — active work and handoff notes.
 - `prompts.md` — concise log of program-related prompts.

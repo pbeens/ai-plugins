@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "humaneyes",
+  "version": "0.1.0",
+  "description": "Revise text so it reads naturally while preserving meaning, tone, and structure.",
+  "author": {
+    "name": "Peter Beens"
+  },
+  "interface": {
+    "displayName": "HumanEyes",
+    "shortDescription": "Make writing sound natural",
+    "longDescription": "HumanEyes revises user-provided text so it reads naturally while preserving the original meaning, intent, tone, formality, structure, and substantive content. It removes stock AI-patterned phrasing, unnecessary repetition, and mechanical wording without adding ideas, emotion, or commentary. It works in ChatGPT and Codex and does not connect to external services or take actions outside the conversation.",
+    "developerName": "Peter Beens",
+    "category": "Productivity",
+    "capabilities": [
+      "Revise text for natural flow without changing its meaning"
+    ],
+    "defaultPrompt": "Revise this text so it reads naturally while preserving its meaning, tone, and structure.",
+    "websiteURL": "https://peter.beens.ca/chatgpt-plugins/humaneyes/",
+    "privacyPolicyURL": "https://peter.beens.ca/chatgpt-plugins/humaneyes/privacy.html",
+    "supportURL": "https://peter.beens.ca/chatgpt-plugins/humaneyes/support.html",
+    "termsOfServiceURL": "https://peter.beens.ca/chatgpt-plugins/humaneyes/terms.html",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

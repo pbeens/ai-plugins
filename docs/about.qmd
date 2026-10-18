@@ -13,12 +13,16 @@ Each plugin is maintained as a self-contained package under `plugins/`. The mark
 2. Adapt the workflow into a reusable `SKILL.md`.
 3. Add a portable plugin manifest and any compatibility overlay.
 4. Record the source mapping and migration decisions.
-5. Run validation and generate a ZIP package.
+5. Run validation and generate OpenAI and Claude ZIP packages.
 6. Review the change before importing or syncing the public marketplace.
 
 ## Validation and Packaging
 
-The repository checks JSON manifests, local marketplace paths, skill frontmatter, icon dimensions, and synchronized compatibility metadata. GitHub Actions runs those checks and uploads ZIP packages as workflow artifacts.
+The repository checks JSON manifests, local marketplace paths, skill frontmatter,
+icon dimensions, and synchronized compatibility metadata. The packaging script
+creates OpenAI archives under `exports/OpenAI/` and Claude Code archives under
+`exports/Claude/`. GitHub Actions runs those checks and uploads both sets of ZIP
+packages as workflow artifacts.
 
 ## Official Reference
 

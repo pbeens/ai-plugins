@@ -11,6 +11,10 @@ The intentional site pages are:
 - [Obsidian Notes privacy policy](obsidian-notes/privacy.qmd)
 - [Obsidian Notes support](obsidian-notes/support.qmd)
 - [Obsidian Notes terms of service](obsidian-notes/terms.qmd)
+- [HumanEyes](humaneyes/index.qmd)
+- [HumanEyes privacy policy](humaneyes/privacy.qmd)
+- [HumanEyes support](humaneyes/support.qmd)
+- [HumanEyes terms of service](humaneyes/terms.qmd)
 - The plugin collection is listed directly on the home page.
 
 Each public plugin gets a dedicated folder under `docs/`. Its `index.qmd` is the user-facing landing page, and plugin-specific policy pages such as `privacy.qmd` stay beside it. Quarto publishes these as stable folder URLs, which are used by the plugin manifest.

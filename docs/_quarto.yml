@@ -11,6 +11,10 @@ project:
     - obsidian-notes/privacy.qmd
     - obsidian-notes/support.qmd
     - obsidian-notes/terms.qmd
+    - humaneyes/index.qmd
+    - humaneyes/privacy.qmd
+    - humaneyes/support.qmd
+    - humaneyes/terms.qmd
 
 website:
   title: "ChatGPT Plugins"

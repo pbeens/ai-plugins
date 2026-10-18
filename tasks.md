@@ -18,11 +18,14 @@ Prepare Obsidian Notes as the next validated, skill-only plugin package for publ
 - [x] Inspect Obsidian Notes source instructions and icon.
 - [x] Create the initial Obsidian Notes skill package and migration record.
 - [x] Add Obsidian Notes support and terms URLs after directory review feedback.
-- [ ] Build and inspect the Obsidian Notes submission ZIP.
+- [x] Build and inspect the OpenAI and Claude plugin ZIP packages.
 - [ ] After deployment, verify every plugin landing page and privacy-policy URL returns successfully before public submission.
-- [ ] Add HumanEyes after Presenter Thanks is verified.
+- [x] Add the initial HumanEyes skill-only package and migration record.
 - [ ] Add and integrate a feedback form into the GitHub Pages documentation site.
 - [x] Build the initial Quarto GitHub Pages site with search and Buy Me a Coffee navigation.
+- [x] Add the `adapt-for-claude` skill, Claude overlays, and upload-ready Claude skill ZIPs.
+- [ ] Upload each `exports/Claude/` ZIP under Customize > Skills on claude.ai and record the result.
+- [ ] Add vault-aware tagging to Obsidian Notes: read `ALL-TAGS.txt` first, reuse the best existing tag (preferring the higher-count tag for overlaps), and create new tags only when necessary using the specified hyphenation, capitalization, acronym, brand-spelling, singular-form, and escaped-hash conventions.
 
 ## Open Questions
 

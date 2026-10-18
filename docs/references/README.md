@@ -31,3 +31,13 @@ repository guidance for any requirements that have changed.
 These guidelines cover directory expectations for both MCP and skills-only
 plugins. Review them before public submission and when preparing a resubmission
 after directory feedback.
+
+## Claude skill and plugin sharing
+
+- [Claude skill and plugin sharing guidance](claude-plugin-sharing.md)
+- Source: User-provided guidance from Claude, saved October 18, 2026.
+
+This reference records possible Claude distribution paths, the expected Claude
+Code plugin wrapper, public-submission checklist items, and the HumanEyes
+phrase-list licensing checkpoint. Verify current Anthropic requirements before
+submission.

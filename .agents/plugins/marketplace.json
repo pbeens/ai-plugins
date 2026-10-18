@@ -21,6 +21,13 @@
         "source": "local",
         "path": "./plugins/obsidian-notes"
       }
+    },
+    {
+      "name": "humaneyes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/humaneyes"
+      }
     }
   ]
 }

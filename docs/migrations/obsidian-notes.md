@@ -2,7 +2,7 @@
 
 ## Status
 
-Source inspected and skill-only package prepared. Version 0.1.2 explicitly suppresses ChatGPT content-reference markup in generated notes; version 0.1.1 added public support and terms pages after the initial directory review requested those listing URLs.
+Source inspected and skill-only package prepared. Version 0.1.3 makes the Claude skill's citation cleanup explicit, naming the `-content-reference{...}` directive pattern and bracketed `【4†source】` markers; version 0.1.2 explicitly suppresses ChatGPT content-reference markup in generated notes; version 0.1.1 added public support and terms pages after the initial directory review requested those listing URLs.
 
 ## Source GPT
 

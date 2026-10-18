@@ -1,0 +1,43 @@
+---
+title: "HumanEyes"
+subtitle: "Make writing sound natural"
+---
+
+HumanEyes revises pasted text so it reads naturally while preserving the
+original meaning, intent, tone, formality, structure, and substantive content.
+
+## What It Does
+
+Paste an email, message, article, report, or other draft. HumanEyes removes
+stock AI-patterned phrasing, unnecessary repetition, and mechanical wording
+without adding ideas, emotion, or commentary.
+
+It can help with:
+
+- Clearer flow and sentence rhythm
+- Plain-language wording
+- Less repetition and tonal padding
+- Consistent ASCII punctuation
+- Minimal edits when the source already reads naturally
+
+## Output
+
+HumanEyes outputs only the revised text. It does not provide an edit summary,
+explanation, preamble, or postscript.
+
+## Availability
+
+HumanEyes works in both ChatGPT and Codex. It does not connect to external
+services or take actions outside the conversation.
+
+## Privacy
+
+Read the [HumanEyes privacy policy](privacy.html).
+
+## Support
+
+Get help through the [HumanEyes support page](support.html).
+
+## Terms of Service
+
+Review the [HumanEyes terms of service](terms.html).
