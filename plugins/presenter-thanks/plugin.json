@@ -20,6 +20,8 @@
         "defaultPrompt": "Help me write a short thank-you message for a presenter.",
         "websiteURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks/",
         "privacyPolicyURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks/privacy.html",
+        "supportURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks/support.html",
+        "termsOfServiceURL": "https://peter.beens.ca/chatgpt-plugins/presenter-thanks/terms.html",
         "logo": "./assets/icon.png",
         "composerIcon": "./assets/icon.png"
       }

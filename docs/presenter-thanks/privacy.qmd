@@ -23,4 +23,4 @@ This policy may be updated when the plugin’s behavior changes. The effective d
 
 ## Contact
 
-For questions about Presenter Thanks, use the support contact or support process associated with the plugin’s listing.
+For questions about Presenter Thanks, use the [Presenter Thanks support page](support.html).

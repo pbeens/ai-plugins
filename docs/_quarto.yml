@@ -7,6 +7,8 @@ project:
     - index.qmd
     - presenter-thanks/index.qmd
     - presenter-thanks/privacy.qmd
+    - presenter-thanks/support.qmd
+    - presenter-thanks/terms.qmd
     - obsidian-notes/index.qmd
     - obsidian-notes/privacy.qmd
     - obsidian-notes/support.qmd

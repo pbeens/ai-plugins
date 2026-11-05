@@ -1,0 +1,32 @@
+---
+title: "Support"
+subtitle: "Presenter Thanks"
+---
+
+## Getting help
+
+Presenter Thanks is a skill-only plugin for ChatGPT and Codex that helps draft
+short, personalized thank-you messages and speeches for presenters.
+
+For support, report a reproducible problem or request an improvement through
+email: [support@beensconsulting.com](mailto:support@beensconsulting.com?subject=Presenter%20Thanks%20support%20request).
+Please do not include private conversation content, credentials, or other
+sensitive information in your message.
+
+When reporting a problem, include:
+
+- What you were trying to do
+- What happened
+- What you expected to happen
+- A sanitized example, if one is useful
+
+## Scope and limitations
+
+Presenter Thanks drafts messages from details you provide, such as the
+presenter's name, presentation topic, memorable points, and preferred tone.
+Review the wording and verify names, facts, and quotations before using it.
+
+Presenter Thanks does not connect to an external service, run an external server,
+or take actions outside the ChatGPT or Codex conversation. ChatGPT and Codex
+availability, conversation handling, and account-level support remain governed
+by OpenAI.

@@ -4,6 +4,14 @@
 
 Initial package created and locally validated; ZIP package generated.
 
+Support and terms pages were added on November 5, 2026, following the Obsidian
+Notes page format. Both manifests and the rebuilt `0.1.0` OpenAI ZIP now include
+their plugin-specific URLs. The archive was inspected for synchronized manifests,
+source-file agreement, required assets, and icon dimensions. Public URL verification
+could not be completed through the web tool; deploy and verify the pages before
+resubmission. The portal also reports that it is not accepting more skills-only
+submissions at this time; adding URLs does not resolve that restriction.
+
 ## Source GPT
 
 - Original GPT: [Presenter Thanks](https://chatgpt.com/g/g-rE36FJXp9-presenter-thanks)

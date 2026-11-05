@@ -1,3 +1,15 @@
+## 2026-11-05 — Rebuild Presenter Thanks submission ZIP
+
+- Prompt: Rebuild the Presenter Thanks ZIP with the added support and terms URLs.
+- Active agent: Codex
+- Technical context: Keep version 0.1.0 and rebuild only its OpenAI archive; inspect both packaged manifests and assets. Public URL verification remains pending, and the portal's skills-only submission restriction remains unresolved.
+
+## 2026-11-05 — Complete Presenter Thanks web pages
+
+- Prompt: Create the missing Presenter Thanks web pages using Obsidian Notes as the reference.
+- Active agent: Codex
+- Technical context: Add support and terms pages, link them from the landing and privacy pages, register them in Quarto and breadcrumbs, and synchronize manifest URLs.
+
 ## 2026-10-18T09:43:16-0400 — Add Obsidian Notes tagging task
 
 - Prompt: Add a future task to the Obsidian Notes plugin requiring vault-aware tag selection and the supplied conventions for existing tags, new tags, and escaped hash characters.

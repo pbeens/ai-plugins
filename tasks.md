@@ -6,6 +6,9 @@ Prepare Obsidian Notes as the next validated, skill-only plugin package for publ
 
 ## Next Tasks
 
+- [x] Add Presenter Thanks support and terms pages, site navigation, and manifest URLs to match Obsidian Notes.
+- [x] Rebuild and inspect the Presenter Thanks OpenAI ZIP with support and terms URLs in both manifests.
+- [ ] Deploy the Presenter Thanks support and terms pages and verify their custom-domain URLs before resubmission.
 - [x] Create repository guidance and marketplace layout.
 - [x] Convert Presenter Thanks instructions into a `SKILL.md`.
 - [x] Copy and verify the Presenter Thanks icon.

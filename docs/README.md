@@ -7,6 +7,8 @@ The intentional site pages are:
 - [Home](index.qmd)
 - [Presenter Thanks](presenter-thanks/index.qmd)
 - [Presenter Thanks privacy policy](presenter-thanks/privacy.qmd)
+- [Presenter Thanks support](presenter-thanks/support.qmd)
+- [Presenter Thanks terms of service](presenter-thanks/terms.qmd)
 - [Obsidian Notes](obsidian-notes/index.qmd)
 - [Obsidian Notes privacy policy](obsidian-notes/privacy.qmd)
 - [Obsidian Notes support](obsidian-notes/support.qmd)

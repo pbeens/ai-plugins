@@ -51,3 +51,11 @@ Presenter Thanks is not publicly available yet. Once it is released, this page w
 ## Privacy
 
 Read the [Presenter Thanks privacy policy](privacy.html).
+
+## Support
+
+Get help through the [Presenter Thanks support page](support.html).
+
+## Terms of Service
+
+Review the [Presenter Thanks terms of service](terms.html).

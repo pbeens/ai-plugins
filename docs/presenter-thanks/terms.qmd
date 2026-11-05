@@ -1,0 +1,37 @@
+---
+title: "Terms of Service"
+subtitle: "Presenter Thanks"
+---
+
+**Effective date:** November 5, 2026
+
+These terms apply to your use of Presenter Thanks, a skill-only plugin for ChatGPT and Codex published by Peter Beens.
+
+## Service
+
+Presenter Thanks helps draft short, personalized thank-you messages and speeches
+for presenters using information supplied by a user. It is provided through
+ChatGPT and Codex and does not connect to an external service, run an external
+server, or take actions outside the ChatGPT or Codex conversation.
+
+## Your responsibilities
+
+You are responsible for the information you provide, for reviewing generated
+messages before using them, and for complying with applicable law and the rights
+of others. Do not provide information that you are not authorized to use.
+
+## No guarantee of accuracy
+
+Generated messages may contain omissions or mistakes. Verify names, facts,
+attributions, and quotations, and make sure the wording suits the presenter,
+audience, and occasion before sharing or delivering a message.
+
+## ChatGPT and Codex terms and availability
+
+Your use of ChatGPT or Codex and any related account is also governed by the
+terms and policies that apply to that service. Availability may change, and the
+plugin may be updated, suspended, or discontinued.
+
+## Contact
+
+For questions or issue reports, use the [Presenter Thanks support page](support.html).
